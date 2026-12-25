@@ -1,0 +1,1 @@
+import{x as e}from"./kit-CM3ZWUfX.js";var t=Object.assign({}),n=/\/experiments\/([^/]+)\/outcomes\.json$/,r=Object.fromEntries(Object.entries(t).flatMap(([t,r])=>{let i=n.exec(t)?.[1],a=e({outcomes:r});return i===void 0||a===void 0?[]:[[i,a]]}));export{r as outcomeList};

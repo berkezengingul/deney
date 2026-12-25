@@ -15,6 +15,9 @@ This animal is built on a third-party base model, then reshaped and repainted in
 |---|---|---|---|---|
 | Arctic fox (`assets/arctic-fox-*.glb`) | Fox | Quaternius | https://poly.pizza/m/Bc97C66HKi | CC0 1.0 (public domain) |
 
+The globe's coastlines, lakes and borders come from Natural Earth 1:50m (https://www.naturalearthdata.com/,
+public domain); its relief, vegetation colours and clouds are our own.
+
 All other models in `assets/` were made for this site in Blender.
 
 Reference photographs from Wikimedia Commons were used only to check proportions and colours;
